@@ -1,7 +1,159 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101210"><meta name="description" content="Aravind S — Associate Software Developer at Oracle. OCI Certified Generative AI Professional. Explore cloud engineering, AI agents, secure systems, published research, and a game you can play."><title>Aravind S — Engineer. Explore. Evolve.</title><link rel="stylesheet" href="style.css?v=4"><link rel="stylesheet" href="orbital.css?v=5"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101210"><meta name="description" content="Aravind S — Associate Software Developer at Oracle. OCI Certified Generative AI Professional. Explore cloud engineering, AI agents, secure systems, published research, and a game you can play."><title>Aravind S — Engineer. Explore. Evolve.</title><link rel="stylesheet" href="style.css?v=4"><link rel="stylesheet" href="orbital.css?v=5">
+<style>
+/* Palm Circuit invitation. Keep the illustration and motion local to this link. */
+.hero-copy{container-type:inline-size;min-width:0}
+.pc-pass{
+ --pc-height:84px;--pc-track:152px;--pc-offset:0px;
+ position:relative;isolation:isolate;display:flex;align-items:center;gap:12px;overflow:hidden;
+ margin:23px 0 0;width:min(100%,498px);height:var(--pc-height);padding-right:17px;
+ background:linear-gradient(105deg,#1a2522,#1c2218 60%,#202719);
+ border-radius:10px;box-shadow:0 0 0 1px #525c3d;transition:box-shadow .25s,transform .25s;
+}
+.pc-pass+.hero-note{margin-top:27px}
+.pc-window{position:relative;width:var(--pc-track);align-self:stretch;flex:none}
+.pc-scenery,.pc-buggy{position:absolute;top:0;left:var(--pc-offset);height:100%;width:auto;max-width:none}
+.pc-scenery{mask-image:linear-gradient(to right,black 68%,transparent 100%)}
+.pc-buggy{z-index:3;overflow:visible;pointer-events:none;transform-origin:35% 77%}
+.pc-caption{flex:1;position:relative;line-height:1.2}
+.pc-caption small{display:flex;align-items:center;gap:8px;color:#ccf588;letter-spacing:1.35px;font-size:9px;font-weight:700}
+.pc-caption strong{display:block;margin-top:6px;font:600 17px/1.15 'Space Grotesk',sans-serif;letter-spacing:-.64px}
+.pc-caption em{font-size:1.15em}
+.pc-chequer{display:inline-block;flex:none;background:conic-gradient(from 90deg,currentColor 25%,transparent 0 50%,currentColor 0 75%,transparent 0) 0 0/6px 6px;width:15px;height:9px;transform:skewX(-12deg)}
+.pc-go{width:33px;height:33px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--accent);color:#172010;transition:transform .2s}
+.pc-go svg{width:18px;height:18px}
+.pc-beep{position:absolute;z-index:4;top:11%;left:56%;font:bold 10px/1 monospace;color:#121422;white-space:nowrap;
+ padding:4px 6px;border:2px solid #101724;border-radius:4px;background:#fff5ce;opacity:0;transform:rotate(-7deg) scale(.25);transform-origin:bottom left;transition:.2s}
+.pc-beep:before{content:"";position:absolute;left:7px;top:100%;border:4px solid transparent;border-top:6px solid #fff5ce;transform:skewX(-26deg)}
+.pc-chassis{animation:pc-bob .48s steps(2) infinite}
+.pc-dust{animation:pc-puff .7s steps(7) infinite}
+.pc-dashes{animation:pc-asphalt .68s linear infinite}
+.pc-pass:is(:hover,:focus-visible){box-shadow:0 0 0 1px var(--accent),0 5px 26px #9be84d11;transform:translateY(-2px)}
+.pc-pass:is(:hover,:focus-visible) .pc-go{transform:rotate(-35deg)}
+.pc-pass:is(:hover,:focus-visible) .pc-dashes{animation-duration:.2s}
+.pc-pass:is(:hover,:focus-visible) .pc-beep{opacity:1;transform:rotate(-7deg) scale(1)}
+.pc-pass:is(:hover,:focus-visible) .pc-buggy{animation:pc-wheelie .62s ease-in-out both}
+.pc-pass.pc-leaving .pc-caption,.pc-pass.pc-leaving .pc-go,.pc-pass.pc-leaving .pc-beep{opacity:0;transition:opacity .12s}
+.pc-pass.pc-leaving .pc-buggy{animation:pc-zoom .65s ease-in both}
+.pc-pass.pc-leaving:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 0 77%,#f7bc6c 77% 79%,#292d3b 79% 100%),linear-gradient(#48356c,#f78065 55%,#ffbd5a 76%);animation:pc-reveal .3s both}
+.pc-pass.pc-leaving:after{content:"";position:absolute;inset:0 5% 0 auto;width:24px;background:repeating-conic-gradient(#fffbd2 0 25%,#131826 0 50%) 0 0/16px 16px;transform:skewX(-12deg);animation:pc-reveal .24s both}
+.pc-alt{display:inline-flex;align-items:center;gap:9px;font-weight:600}
+.pc-alt .pc-chequer{color:var(--accent)}
+@keyframes pc-bob{50%{transform:translateY(-.65px)}}
+@keyframes pc-puff{to{transform:translate(-8px,-2px);opacity:0}}
+@keyframes pc-asphalt{to{transform:translateX(-20px)}}
+@keyframes pc-wheelie{0%,100%{transform:none}20%{transform:translateX(-3%) rotate(4deg)}55%{transform:translateX(3%) rotate(-12deg)}85%{transform:translateX(2%) rotate(2deg)}}
+@keyframes pc-zoom{0%{transform:none}24%{transform:translateX(-5%) rotate(-9deg)}100%{transform:translateX(100cqi)}}
+@keyframes pc-reveal{from{opacity:0}}
+@media(min-width:701px){.hero-copy{padding-block:31px}.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}}
+@media(min-width:701px) and (max-width:1150px){
+ .hero-copy{padding-right:20px}
+ .hero-copy h1{font-size:min(8.5vw,83px);letter-spacing:-.06em}
+}
+@media(min-width:381px) and (max-width:445px){
+ header nav{gap:clamp(7px,calc(18vw - 60px),16px);font-size:10px}
+ header .resume-link{white-space:nowrap}
+}
+@container (max-width:495px){
+ .pc-pass{--pc-height:78px;--pc-track:132px;gap:8px;padding-right:13px}
+ .pc-caption strong{font-size:16px}
+ .pc-caption small{letter-spacing:1px;font-size:8px}
+ .pc-go{width:29px;height:29px}
+}
+@container (max-width:455px){
+ .pc-pass{--pc-track:120px;--pc-offset:-8px;gap:9px}
+ .pc-caption strong{max-width:175px;line-height:1.1;margin-top:4px;text-wrap:balance}
+ .pc-caption small{letter-spacing:.85px;font-size:8px;gap:5px}
+ .pc-beep{left:47%;font-size:9px}
+}
+@container (max-width:342px){
+ .pc-pass{--pc-track:98px;--pc-offset:-10px;--pc-height:70px;padding-right:9px;gap:8px}
+ .pc-caption strong{font-size:14px}
+ .pc-caption small{font-size:7.5px;letter-spacing:.6px}
+ .pc-caption .pc-chequer{display:none}
+ .pc-go{width:24px;height:24px}
+ .pc-go svg{width:15px;height:15px}
+ .pc-beep{left:36%;font-size:8px}
+}
+</style>
+</head>
 <body><a class="skip" href="#main">Skip to content</a><div id="progress"></div><header><a class="logo" href="#">a<span>s.</span><small>ARAVIND S</small></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#ai">AI</a><a href="#journey">Journey</a><a href="#about">About</a><a href="#play">Play</a><a href="#contact">Contact</a></nav><button class="resume-link" data-resume>Résumé <span>↗</span></button></header>
-<main id="main"><section class="hero"><div class="hero-top"><span><i></i> FULL STACK DEVELOPER · AI &amp; CLOUD</span><span class="hero-tagline">FROM IDEAS TO CODE. FROM CODE TO COMPANY.</span></div><div class="hero-grid"><div class="hero-copy"><p class="eyebrow">HELLO, I'M ARAVIND.</p><h1>Engineering<br>the <em>next.</em></h1><p class="intro">From thoughtful interfaces to resilient cloud systems.<br> I turn complex challenges into software that works, increasingly with generative AI.</p><div class="actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="#contact">Let's connect <span>↗</span></a><a class="text-link play-link" href="https://aravind202leo.github.io/moon-relay/">Bored? Play my game <span>🚀</span></a></div><div class="hero-note"><span class="mini-logo">O</span><span><strong>Associate Software Developer</strong> at Oracle<small>Cloud platforms · Distributed systems · Full-stack engineering · Generative AI</small></span></div></div><div class="orbital" aria-label="Interactive orbital platform illustration">
+<main id="main"><section class="hero"><div class="hero-top"><span><i></i> FULL STACK DEVELOPER · AI &amp; CLOUD</span><span class="hero-tagline">FROM IDEAS TO CODE. FROM CODE TO COMPANY.</span></div><div class="hero-grid"><div class="hero-copy"><p class="eyebrow">HELLO, I'M ARAVIND.</p><h1>Engineering<br>the <em>next.</em></h1><p class="intro">From thoughtful interfaces to resilient cloud systems.<br> I turn complex challenges into software that works, increasingly with generative AI.</p><div class="actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="#contact">Let's connect <span>↗</span></a><a class="text-link play-link" href="https://aravind202leo.github.io/moon-relay/">Bored? Play my game <span>🚀</span></a></div>
+<a class="pc-pass" href="https://aravind202leo.github.io/palm-circuit/">
+  <span class="pc-window" aria-hidden="true">
+  <svg class="pc-scenery" viewBox="0 0 80 44" aria-hidden="true" shape-rendering="crispEdges" preserveAspectRatio="xMinYMid slice">
+    <defs>
+      <linearGradient id="pc-sunset" x2="0" y2="1">
+        <stop stop-color="#423575"/><stop offset=".45" stop-color="#bb5681"/><stop offset=".75" stop-color="#fb8269"/><stop offset="1" stop-color="#ffbc65"/>
+      </linearGradient>
+      <g id="pc-palm">
+        <path fill="#121d2a" d="M0 0h2v3H1v3H0v4h-1v6h1v5h1v4h-5v-4h-1v-9h1V8h1V5h1V2h2z"/>
+        <path fill="#182137" d="M0 1h-3v-2h-6v1h-4v2h-2v3h2V4h4V3h2V2h4v1h2v2h3V3h4V2h4v1h3v1h2V1h-2v-2h-3v-1H5v1H2v1H0z"/>
+        <path fill="#121d2a" d="M0 1h-6v2h-3v2h-1v5h1V9h1V7h2V6h1V5h3V4h2v4h2V4h2v2h2v2h2v2h1V5H8V3H6V2H1z"/>
+        <path fill="#182137" d="M0 1h-2v-3h-2v-2h-4v-2h6v1h2v2h1v2h1v-3h2v-2h2v-1h5v1H9v1H7v1H6v2H4v2H3v2z"/>
+      </g>
+    </defs>
+    <path fill="url(#pc-sunset)" d="M0 0h80v26H0z"/>
+    <path fill="#ffe5ab" d="M5 4h1v1H5zM29 6h1v1h-1zM41 3h1v1h-1zM63 6h1v1h-1zM70 2h1v1h-1z"/>
+    <path fill="#ffaf91" opacity=".68" d="M0 17h9v-1h7v1h4v1H0zm20-6h4v-1h6v1h5v1H20zM58 14h6v-1h8v2H58z"/>
+    <path fill="#ffe787" d="M44 8h8v1h2v1h1v1h1v2h1v2h1v3H38v-3h1v-2h1v-2h1v-1h1V9h2zm-6 11h20v2H38zm1 3h18v1H39z"/>
+    <path fill="#693e61" d="M0 21h5v-1h8v2h9v-1h4v-1h4v-2h5v2h3v2h3v2h13v-2h4v-2h4v-2h9v-3h9v11H0z"/>
+    <path fill="#283248" d="M0 22h10v-1h5v1h4v1h3v1h5v1h8v1H0zm51 3h6v-1h5v-2h5v-1h4v-2h9v7H51z"/>
+    <path fill="#349d9e" d="M0 26h80v7H0z"/>
+    <path fill="#80e1bb" d="M0 26h37v1H0zm7 2h12v1H7zm46-2h27v1H53zm5 2h7v1h-7zm-2 2h14v1H56z"/>
+    <path fill="#ffd382" d="M39 26h15v1H39zm5 2h12v1H44z"/>
+    <use href="#pc-palm" transform="translate(63 16) scale(-.56 .56)"/>
+    <use href="#pc-palm" transform="translate(15 9) scale(1.07)"/>
+    <use href="#pc-palm" transform="translate(0 15) scale(.7)"/>
+    <path fill="#203e37" d="M0 28h4v-2h3v4h7v-2h4v2h5v2h38v-2h4v-2h3v1h4v-4h8v10H0z"/>
+    <path fill="#779450" d="M0 31h6v1h7v-1h5v1h43v-1h6v-1h4v2h9v3H0z"/>
+    <path fill="#292d3b" d="M0 34h80v10H0z"/>
+    <path fill="#f6b56e" d="M0 33h80v1H0z"/>
+    <path fill="#495065" d="M0 36h80v1H0zM0 43h80v1H0z"/>
+    <path class="pc-dashes" stroke="#ffdf8d" stroke-dasharray="9 11" d="M0 41.5h110"/>
+    <ellipse cx="36" cy="38" rx="24" ry="2" fill="#101420"/>
+  </svg>
+  <span class="pc-beep">BEEP BEEP!</span>
+  </span>
+  <svg class="pc-buggy" viewBox="0 0 80 44" aria-hidden="true" shape-rendering="crispEdges">
+    <defs>
+      <g id="pc-wheel">
+        <path fill="#101522" d="M-3-6h6v1h2v2h1v6H5v2H3v1h-6V5h-2V3h-1v-6h1v-2h2z"/>
+        <path fill="#4c5060" d="M-3-5h6v1h1v1h1v2H4v-1H2v-1h-4v1h-2v1h-1v-2h1v-1h1z"/>
+        <path fill="#f7ae26" d="M-1-3h2v1h1v1h1v2H2v1H1v1h-2V2h-1V1h-1v-2h1v-1h1z"/>
+        <path fill="#ffefaf" d="M-1-3h2v1h1v1h-4v-1h1z"/><path fill="#272431" d="M-1-1h2v2h-2z"/>
+      </g>
+    </defs>
+    <g class="pc-dust" fill="#ffe8c1"><path d="M7 36h6v1H7zm3-2h5v1h-5zm-7 0h2v1H3zm9 4h4v1h-4z"/></g>
+    <g class="pc-chassis">
+      <path fill="#151926" d="M16 31h-3v-6h2v-2h6v-6h2v-2h9v2h-7v1h-1v6h3v1h9v-2h4v-3h2v-2h2v2h-1v3h7v1h4v1h2v2h2v3h2v3h-5v2H18v-2h-3z"/>
+      <path fill="#949198" d="M15 26h1v4h-1zm8-9h1v5h-1zm6 15h13v1H29z"/>
+      <path fill="#fff2cc" d="M19 11h1v14h-1zM8 10h5v1h6v6h-6v-1H8z"/>
+      <path fill="#142139" d="M8 10h3v2H8zm5 1h3v2h-3zm3 2h3v2h-3zm-5-1h2v2h-2zm-3 2h3v2H8zm5 1h3v2h-3z"/>
+      <path fill="#d03227" d="M28 22h7v2h2v3h-9z"/><path fill="#fff1cf" d="M36 22h3v2h-3z"/>
+      <path fill="#131827" d="M30 11h6v1h2v2h1v2h1v5h-2v2h-3v1h-6v-1h-2v-2h-1v-6h1v-2h1v-1h2z"/>
+      <path fill="#fa4937" d="M30 12h6v1h1v1h1v2h-7v6h5v1h-7v-1h-1v-2h-1v-5h1v-1h1v-1h1z"/>
+      <path fill="#ff8f54" d="M28 15h1v-1h1v-1h4v1h-3v1h-1v2h-2z"/>
+      <path fill="#fff5ce" d="M33 12h2v2h1v2h-2v-2h-1zM29 18h2v2h-2z"/>
+      <path fill="#303f5b" d="M32 17h7v3h-6v-1h-1z"/><path fill="#9eeaf5" d="M33 17h3v1h-3zm4 0h1v1h-1z"/>
+      <path fill="#e47511" d="M17 25h11v1h9v-2h12v1h5v2h2v4H17z"/>
+      <path fill="#ffca21" d="M17 24h11v2h9v-2h12v1h4v2H42v2h-2v2H29v-3h-2v-2H17z"/>
+      <path fill="#fff4a6" d="M17 24h11v1H17zm12 2h10v1H29zm10-2h10v1H39zm10 1h4v1h-4z"/>
+      <path fill="#fff7d2" d="M54 27h3v2h-3z"/><path fill="#a5b0b2" d="M55 31h4v1h-4zm-42 0h4v1h-4z"/>
+      <path fill="#182133" d="M18 27h9v1h2v2h1v2H16v-3h2zm25 1h2v-1h7v1h2v2h1v2H42v-2h1zM32 27h3v3h-3zm4 0h3v2h-1v1h-1v-2h-1z"/>
+      <path fill="#ffdd67" d="M33 28h1v1h-1z"/>
+    </g>
+    <use href="#pc-wheel" x="23" y="33"/><use href="#pc-wheel" x="49" y="33"/>
+  </svg>
+  <span class="pc-caption">
+    <small><span class="pc-chequer" aria-hidden="true"></span>PALM CIRCUIT · 3D PORTFOLIO</small>
+    <strong>Why scroll when you can <em>drive?</em></strong>
+  </span>
+  <span class="pc-go" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+  </span>
+</a>
+<div class="hero-note"><span class="mini-logo">O</span><span><strong>Associate Software Developer</strong> at Oracle<small>Cloud platforms · Distributed systems · Full-stack engineering · Generative AI</small></span></div></div><div class="orbital" aria-label="Interactive orbital platform illustration">
   <div class="orbital-stage" aria-hidden="true">
     <div class="orbital-ambient"></div><div class="orbital-grid"></div>
     <div class="orbital-reticle"><span></span><span></span><span></span><span></span></div>
@@ -25,9 +177,26 @@
 <section id="about" class="section about"><div class="about-title"><p class="eyebrow">05 / BEYOND THE CODE</p><h2>Engineer by craft.<br><em>Curious by nature.</em></h2><p>I'm Aravind, an Associate Software Developer at Oracle, from Pudukkottai, Tamil Nadu. I graduated from College of Engineering Guindy, Anna University, and now build software at Oracle.</p><p>I enjoy the space where reliable engineering meets real-world problems — whether that's securing certificates, working with language models and embeddings, or helping a device find its way home.</p><p>I'm an OCI Certified Generative AI Professional with a strong interest in LLMs, RAG and AI agents, and I'm most interested in building agents and AI services that work inside real enterprise systems.</p><p>Outside work I'm a hobbyist game developer who builds Android apps and games. <a class="text-link" href="https://aravind202leo.github.io/moon-relay/">Play Moon Relay ↗</a></p><div class="about-sign">Aravind S<span>KEEP BUILDING. KEEP EVOLVING.</span></div></div><div class="recognition"><p class="eyebrow">MOMENTS THAT MATTER</p><article><span>↗</span><div><small>ORACLE · FY24 Q4</small><h3>Technology Excellence Award</h3><p>Recognized for consolidating Java codebases and streamlining release cycles.</p></div></article><article><span>✳</span><div><small>KURUKSHETRA · 2023</small><h3>1st place, Technovation</h3><p>Multipurpose agricultural drone with autonomous navigation and ArUco-based autodocking.</p></div></article><article><span>◇</span><div><small>TEMENOS · 2021</small><h3>Adopt-IT Scholarship</h3><p>100% tuition scholarship for semesters 3–8, awarded for academic excellence.</p></div></article></div></section>
 <section class="section education"><div class="section-heading"><div><p class="eyebrow">06 / FOUNDATIONS</p><h2>A solid foundation.<br><span>A growing perspective.</span></h2></div></div><div class="education-grid"><article><small>2024 / UNDERGRADUATE</small><strong>8.71 <span>/ 10</span></strong><h3>B.Tech · Information Science & Technology</h3><p>College of Engineering Guindy<br>Anna University, Chennai</p></article><article><small>2020 / HIGHER SECONDARY</small><strong>90<span>%</span></strong><h3>Class XII · 540 / 600</h3><p>Vairams Matric Hr Sec School, Pudukkottai</p><details><summary>View subject results</summary><dl><div><dt>Tamil</dt><dd>80</dd></div><div><dt>English</dt><dd>77</dd></div><div><dt>Physics</dt><dd>93</dd></div><div><dt>Chemistry</dt><dd>96</dd></div><div><dt>Computer Science</dt><dd>97</dd></div><div><dt>Mathematics</dt><dd>97</dd></div></dl></details></article><article><small>2018 / SECONDARY</small><strong>95.8<span>%</span></strong><h3>Class X · 479 / 500</h3><p>Vairams Matric Hr Sec School, Pudukkottai</p><details><summary>View subject results</summary><dl><div><dt>Tamil</dt><dd>92</dd></div><div><dt>English</dt><dd>97</dd></div><div><dt>Mathematics</dt><dd>94</dd></div><div><dt>Science</dt><dd>99</dd></div><div><dt>Social Science</dt><dd>97</dd></div></dl></details></article></div><div class="credentials"><span>ORACLE CERTIFIED</span><p>Generative AI Professional <small>2025</small></p><p>Cloud Infrastructure Foundations Associate <small>2024</small></p></div></section>
 <section class="section research"><p class="eyebrow">07 / RESEARCH & COMMUNITY</p><div class="research-grid"><article class="paper"><span class="paper-label">PUBLISHED RESEARCH ↗</span><h3>Policy-Based Verification and Enforcement for Generation of SSL/TLS Certificates</h3><p>Aravind S · Indra Gandhi K · Prasanna R · Rishith Kumar V</p><small>Springer Nature Singapore · March 2025<br>Smart Innovation, Systems and Technologies · Vol. 422 · pp. 1–13</small><a class="text-link" href="https://doi.org/10.1007/978-981-96-0147-9_1" target="_blank" rel="noopener noreferrer">Explore the publication ↗</a></article><article class="leadership"><h3>Making room for others to grow.</h3><p>Leadership, student communities, and service have been part of my journey alongside engineering.</p><ul><li><strong>Chairperson & General Secretary</strong><span>Information Science and Technology Association · 2022–2024</span></li><li><strong>Technical Coordinator</strong><span>CEG Tech Forum · 2022–2023</span></li><li><strong>General Secretary</strong><span>National Service Scheme · 2022–2024</span></li><li><strong>Treasurer</strong><span>Rotaract Club of CEG · 2021–2022</span></li></ul><p class="small">Also involved in Oracle CSR: school workshops, blood donation drives, and community development.</p></article></div></section>
-<section id="play" class="section play"><div><p class="eyebrow">08 / BORED?</p><h2>Scrolled this far?<br><em>Play my game.</em></h2><p class="muted">Moon Relay is a side-scrolling space shooter I built. Pick a map, dodge, dash, and climb the daily scoreboard.</p><div class="actions"><a class="button primary" id="launch" href="https://aravind202leo.github.io/moon-relay/">Play Moon Relay <span>↗</span></a></div></div><div class="boredom"><small>BOREDOM METER</small><div class="meter"><span class="fill" id="meter-fill"></span></div><p id="meter-text">Calm. Reading mode.</p><small>TIME ON THIS PAGE<b id="mission">T+ 00:00:00</b></small></div></section>
+<section id="play" class="section play"><div><p class="eyebrow">08 / BORED?</p><h2>Scrolled this far?<br><em>Pick your ride.</em></h2><p class="muted">Chase the daily high score in Moon Relay, or take the scenic route through my work in Palm Circuit. No driving licence required.</p><div class="actions"><a class="button primary" id="launch" href="https://aravind202leo.github.io/moon-relay/">Play Moon Relay <span>↗</span></a><a href="https://aravind202leo.github.io/palm-circuit/" class="text-link pc-alt"><b class="pc-chequer" aria-hidden="true"></b>Drive Palm Circuit ↗</a></div></div><div class="boredom"><small>BOREDOM METER</small><div class="meter"><span class="fill" id="meter-fill"></span></div><p id="meter-text">Calm. Reading mode.</p><small>TIME ON THIS PAGE<b id="mission">T+ 00:00:00</b></small></div></section>
 <section id="contact" class="section contact"><p class="eyebrow"><i></i> GREAT THINGS START WITH A CONVERSATION</p><h2>Have something<br>in <em>mind?</em><a href="mailto:aravindsenthilraj2021@gmail.com" aria-label="Email Aravind">↗</a></h2><div class="contact-bottom"><div><a class="email" href="mailto:aravindsenthilraj2021@gmail.com">aravindsenthilraj2021@gmail.com</a><button id="copy-email" aria-label="Copy email address">Copy email ⧉</button><span id="copy-status" role="status"></span></div><div class="socials"><a href="https://www.linkedin.com/in/aravind-s-314b70206/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/Aravind202leo" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://x.com/AravindS176400" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a><a href="https://www.instagram.com/mr.leo_07/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://wa.me/918778784051" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div></div></section></main><footer><a class="logo" href="#">a<span>s.</span></a><span>© <span id="year">2026</span> Aravind S</span><span>BUILT WITH INTENT.</span><a href="#">Back to top ↑</a></footer>
-<aside class="bored" id="bored" hidden><a href="https://aravind202leo.github.io/moon-relay/"><span id="bored-text">Bored? Play my game</span> 🚀</a><button type="button" id="bored-x" aria-label="Dismiss">×</button></aside><dialog id="project-dialog"><button class="close" aria-label="Close project details">×</button><div id="project-details"></div></dialog><dialog id="resume-dialog"><div class="resume-header"><h2>Résumé / Aravind S</h2><a class="button primary" href="assets/Aravind_S_Resume.pdf" download>Download PDF ↓</a><button class="close" aria-label="Close resume">×</button></div><object data="assets/Aravind_S_Resume.pdf" type="application/pdf"><p>Your browser cannot display PDFs. <a href="assets/Aravind_S_Resume.pdf">Open the resume</a>.</p></object></dialog><script src="app.js?v=3"></script><script src="orbital.js?v=2"></script></body></html>
+<aside class="bored" id="bored" hidden><a href="https://aravind202leo.github.io/moon-relay/"><span id="bored-text">Bored? Play my game</span> 🚀</a><button type="button" id="bored-x" aria-label="Dismiss">×</button></aside><dialog id="project-dialog"><button class="close" aria-label="Close project details">×</button><div id="project-details"></div></dialog><dialog id="resume-dialog"><div class="resume-header"><h2>Résumé / Aravind S</h2><a class="button primary" href="assets/Aravind_S_Resume.pdf" download>Download PDF ↓</a><button class="close" aria-label="Close resume">×</button></div><object data="assets/Aravind_S_Resume.pdf" type="application/pdf"><p>Your browser cannot display PDFs. <a href="assets/Aravind_S_Resume.pdf">Open the resume</a>.</p></object></dialog><script src="app.js?v=3"></script><script src="orbital.js?v=2"></script>
+<script>
+(() => {
+  const pass = document.querySelector('.pc-pass');
+  // Keep normal link behavior for reduced motion and opening in another tab.
+  pass.addEventListener('click', event => {
+    if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey ||
+        event.shiftKey || event.altKey || document.documentElement.classList.contains('motion-paused') ||
+        matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    event.preventDefault();
+    if (pass.classList.contains('pc-leaving')) return;
+    pass.classList.add('pc-leaving');
+    setTimeout(() => location.assign(pass.href), 650);
+  });
+  addEventListener('pageshow', () => pass.classList.remove('pc-leaving'));
+})();
+</script>
+</body></html>
 
 
 
